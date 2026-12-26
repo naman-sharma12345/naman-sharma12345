@@ -23,20 +23,7 @@ B.Tech Mathematics & Computing student at JIIT Noida (2024-2028), based in Delhi
 
 ## Open-source contributions
 
-16 merged pull requests in other people's repositories so far, mostly around developer tools, systems and documentation:
-
-- **[octanejs/octane](https://github.com/octanejs/octane)** - 5 merged ([#214](https://github.com/octanejs/octane/pull/214), [#217](https://github.com/octanejs/octane/pull/217), [#219](https://github.com/octanejs/octane/pull/219), [#221](https://github.com/octanejs/octane/pull/221), [#222](https://github.com/octanejs/octane/pull/222))
-- **[libgit2/pygit2](https://github.com/libgit2/pygit2)** - 3 merged ([#1526](https://github.com/libgit2/pygit2/pull/1526), [#1532](https://github.com/libgit2/pygit2/pull/1532), [#1536](https://github.com/libgit2/pygit2/pull/1536))
-- **[github/awesome-copilot](https://github.com/github/awesome-copilot)** - [#7424](https://github.com/github/awesome-copilot/pull/7424)
-- **[apache/shenyu-website](https://github.com/apache/shenyu-website)** - [#1198](https://github.com/apache/shenyu-website/pull/1198)
-- **[apache/camel-website](https://github.com/apache/camel-website)** - [#2026](https://github.com/apache/camel-website/pull/2026)
-- **[elixir-lang/elixir-lang.github.com](https://github.com/elixir-lang/elixir-lang.github.com)** - [#1867](https://github.com/elixir-lang/elixir-lang.github.com/pull/1867)
-- **[dbt-labs/docs.getdbt.com](https://github.com/dbt-labs/docs.getdbt.com)** - [#10596](https://github.com/dbt-labs/docs.getdbt.com/pull/10596)
-- **[quarto-dev/quarto-web](https://github.com/quarto-dev/quarto-web)** - [#2396](https://github.com/quarto-dev/quarto-web/pull/2396)
-- **[asdf-vm/asdf](https://github.com/asdf-vm/asdf)** - [#2374](https://github.com/asdf-vm/asdf/pull/2374)
-- **[anshulbadhani/Portfolio-Website](https://github.com/anshulbadhani/Portfolio-Website)** - [#32](https://github.com/anshulbadhani/Portfolio-Website/pull/32)
-
-Further contributions are in review across projects including .NET MAUI, Apache Pinot and Godot.
+I actively contribute to open source across developer tools, systems and documentation, with merged contributions to projects such as [libgit2/pygit2](https://github.com/libgit2/pygit2), [Octane](https://github.com/octanejs/octane), [Apache ShenYu](https://github.com/apache/shenyu-website), [Apache Camel](https://github.com/apache/camel-website), [Elixir](https://github.com/elixir-lang/elixir-lang.github.com), [dbt](https://github.com/dbt-labs/docs.getdbt.com), [Quarto](https://github.com/quarto-dev/quarto-web) and [asdf](https://github.com/asdf-vm/asdf) - and more in review. You can see the latest [merged pull requests here](https://github.com/search?q=is%3Apr+author%3Anaman-sharma12345+is%3Amerged+-user%3Anaman-sharma12345&type=pullrequests).
 
 ## Tech stack
 
